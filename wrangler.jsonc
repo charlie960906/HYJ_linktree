@@ -1,0 +1,9 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "hyjlinktree",
+  "compatibility_date": "2026-12-01",
+  // 純靜態網站：直接上傳專案根目錄，不需要 build，排除清單在 .assetsignore
+  "assets": {
+    "directory": "./"
+  }
+}
